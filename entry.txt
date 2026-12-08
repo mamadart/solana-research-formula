@@ -1,0 +1,1 @@
+Daily SOL loop, 07:00 UTC: pull Birdeye price, Helius on-chain flows, Santiment sentiment; score each 0-3, act only on 7+ with volume 2x its 7-day median and whale net inflow above $500k. Telegram alert once per signal, dedupe by mint and direction for 24h, log everything; Sundays run the same checks at half weight, so quiet days stay quiet and violent days still shout.
